@@ -2,7 +2,7 @@
   "id": "DEV-41AD298C",
   "name": "Xiaomi 2412DPC0AG",
   "model": "Xiaomi 2412DPC0AG",
-  "authorized": false,
+  "authorized": true,
   "firstSeenAt": 1797007371508,
   "lastSeenAt": 1797007378343
 }
