@@ -1,0 +1,70 @@
+{
+  "id": "8a73daab-300d-4e68-aaa3-000193b15264",
+  "ticketNumber": "CH-20261210-1817",
+  "storeName": "Filial 30",
+  "sectorOrEquipment": "PDV \/ Caixa",
+  "technicianName": "Reinaldo",
+  "status": "OPEN",
+  "problemDescription": "Marcus",
+  "solutionDescription": "não resilvido",
+  "responsibleName": "Luiz",
+  "signatureFileName": "sig_8a73daab-300d-4e68-aaa3-000193b15264_1796937550055.png",
+  "approvalStatus": "PENDING",
+  "approvalNotes": "",
+  "approvedBy": "",
+  "approvedAt": 0,
+  "deviceName": "Xiaomi 2412DPC0AG",
+  "isDeleted": false,
+  "createdAt": 1796937445187,
+  "updatedAt": 1796937550099,
+  "photos": [
+    {
+      "id": "5b6c1c22-53e4-4276-a4fb-ae3724bf9d5e",
+      "ticketId": "8a73daab-300d-4e68-aaa3-000193b15264",
+      "type": "BEFORE",
+      "fileName": "before_1796937504641.jpg",
+      "timestamp": 1796937504784,
+      "watermarked": true
+    },
+    {
+      "id": "d91e63f2-ed75-4c09-9b20-bd4e844da90f",
+      "ticketId": "8a73daab-300d-4e68-aaa3-000193b15264",
+      "type": "AFTER",
+      "fileName": "after_1796937511433.jpg",
+      "timestamp": 1796937511572,
+      "watermarked": true
+    }
+  ],
+  "checklist": [
+    {
+      "id": "6a59cfd4-40a4-4cb9-a14c-61d7a1c6fa9b",
+      "text": "Equipamento testado e funcionando",
+      "isChecked": true
+    },
+    {
+      "id": "5b07ebd2-fe36-4d02-a80c-72934d18c82d",
+      "text": "Cabos organizados e identificados",
+      "isChecked": true
+    },
+    {
+      "id": "b5afd351-4c7a-469d-b041-cbf159c45c11",
+      "text": "Rede \/ Internet validada",
+      "isChecked": true
+    },
+    {
+      "id": "18875a14-65ce-41fe-87ae-8bcf793a32b4",
+      "text": "Sistema \/ PDV operacional",
+      "isChecked": true
+    },
+    {
+      "id": "a0c8caf7-551a-4571-840c-f01e42ad9444",
+      "text": "Local limpo e organizado",
+      "isChecked": false
+    },
+    {
+      "id": "7a6b2bd7-c351-45de-9cbf-27cfdd743699",
+      "text": "Responsável da loja orientado",
+      "isChecked": false
+    }
+  ]
+}
