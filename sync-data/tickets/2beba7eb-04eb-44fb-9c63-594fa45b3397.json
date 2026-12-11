@@ -1,0 +1,73 @@
+{
+  "id": "2beba7eb-04eb-44fb-9c63-594fa45b3397",
+  "ticketNumber": "CH-20261211-1703",
+  "storeName": "Filial 10",
+  "sectorOrEquipment": "PDV \/ Caixa",
+  "technicianName": "Reinaldo",
+  "status": "OPEN",
+  "problemDescription": "caixa não liga",
+  "solutionDescription": "resolveu",
+  "responsibleName": "Fred",
+  "signatureFileName": "sig_2beba7eb-04eb-44fb-9c63-594fa45b3397_1797019515364.png",
+  "approvalStatus": "PENDING",
+  "approvalNotes": "",
+  "approvedBy": "",
+  "approvedAt": 0,
+  "deviceName": "Xiaomi 2412DPC0AG",
+  "scope": "GENERAL",
+  "targetDeviceId": "",
+  "targetDeviceName": "",
+  "isDeleted": false,
+  "createdAt": 1797019430884,
+  "updatedAt": 1797019515406,
+  "photos": [
+    {
+      "id": "65c1d3ba-1454-4e03-bab2-2f363cd82dee",
+      "ticketId": "2beba7eb-04eb-44fb-9c63-594fa45b3397",
+      "type": "BEFORE",
+      "fileName": "before_1797019476646.jpg",
+      "timestamp": 1797019476793,
+      "watermarked": true
+    },
+    {
+      "id": "e4e5473e-cf13-453f-a57a-7a0c5ea176c4",
+      "ticketId": "2beba7eb-04eb-44fb-9c63-594fa45b3397",
+      "type": "AFTER",
+      "fileName": "after_1797019481529.jpg",
+      "timestamp": 1797019481645,
+      "watermarked": true
+    }
+  ],
+  "checklist": [
+    {
+      "id": "7d274a28-b7b7-4a00-9fc7-7320a2c586b0",
+      "text": "Equipamento testado e funcionando",
+      "isChecked": false
+    },
+    {
+      "id": "31d2fc12-2cc2-4d3a-9ab6-87940738a70d",
+      "text": "Cabos organizados e identificados",
+      "isChecked": true
+    },
+    {
+      "id": "ed5dd0de-1d4c-407b-8cd2-9220706dc75b",
+      "text": "Rede \/ Internet validada",
+      "isChecked": false
+    },
+    {
+      "id": "5240a96e-a547-467d-a118-813422d13d38",
+      "text": "Sistema \/ PDV operacional",
+      "isChecked": true
+    },
+    {
+      "id": "f54dd750-8fbb-467b-bdd5-b45b036a7d51",
+      "text": "Local limpo e organizado",
+      "isChecked": false
+    },
+    {
+      "id": "9a42637a-4940-44b4-a91a-c6b122d228e5",
+      "text": "Responsável da loja orientado",
+      "isChecked": false
+    }
+  ]
+}
