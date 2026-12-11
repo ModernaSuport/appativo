@@ -2,7 +2,7 @@
   "id": "56a1f426-630c-4b68-ac65-1735c2fbfa0b",
   "ticketNumber": "CH-20261211-1357",
   "storeName": "matriz",
-  "sectorOrEquipment": "Rack \/ Rede",
+  "sectorOrEquipment": "Rack / Rede",
   "technicianName": "Binbin",
   "status": "OPEN",
   "problemDescription": "erro",
@@ -16,7 +16,7 @@
   "deviceName": "samsung SM-S911B",
   "isDeleted": false,
   "createdAt": 1797008235308,
-  "updatedAt": 1797008288138,
+  "updatedAt": 1797011657471,
   "photos": [
     {
       "id": "c4562d27-0e9a-4a89-afc6-52398c69037d",
@@ -48,12 +48,12 @@
     },
     {
       "id": "0cedb2cf-5bd8-44c8-b09d-d96505b471e0",
-      "text": "Rede \/ Internet validada",
+      "text": "Rede / Internet validada",
       "isChecked": false
     },
     {
       "id": "8c1c8fa0-e36f-41af-9073-ea1b96bebc77",
-      "text": "Sistema \/ PDV operacional",
+      "text": "Sistema / PDV operacional",
       "isChecked": false
     },
     {
@@ -66,5 +66,8 @@
       "text": "Responsável da loja orientado",
       "isChecked": false
     }
-  ]
+  ],
+  "scope": "URGENT",
+  "targetDeviceId": "",
+  "targetDeviceName": ""
 }
