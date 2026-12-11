@@ -1,0 +1,73 @@
+{
+  "id": "f52a72c9-b6a9-4a71-9a18-1540c52988a6",
+  "ticketNumber": "CH-20261211-1509",
+  "storeName": "CED",
+  "sectorOrEquipment": "Pc da Bruna",
+  "technicianName": "KingNaldo",
+  "status": "COMPLETED",
+  "problemDescription": "Mal uso",
+  "solutionDescription": "Shell do pendrive",
+  "responsibleName": "Cleriao",
+  "signatureFileName": "sig_f52a72c9-b6a9-4a71-9a18-1540c52988a6_1797012685211.png",
+  "approvalStatus": "PENDING",
+  "approvalNotes": "",
+  "approvedBy": "",
+  "approvedAt": 0,
+  "deviceName": "Xiaomi 2412DPC0AG",
+  "scope": "GENERAL",
+  "targetDeviceId": "",
+  "targetDeviceName": "",
+  "isDeleted": false,
+  "createdAt": 1797012581180,
+  "updatedAt": 1797012685258,
+  "photos": [
+    {
+      "id": "9d4f530d-b5c9-45e3-b73e-a2a2d60a9f69",
+      "ticketId": "f52a72c9-b6a9-4a71-9a18-1540c52988a6",
+      "type": "BEFORE",
+      "fileName": "before_1797012616937.jpg",
+      "timestamp": 1797012617109,
+      "watermarked": true
+    },
+    {
+      "id": "8cc4d59c-0983-4035-825e-0f6bd3839911",
+      "ticketId": "f52a72c9-b6a9-4a71-9a18-1540c52988a6",
+      "type": "AFTER",
+      "fileName": "after_1797012621826.jpg",
+      "timestamp": 1797012621953,
+      "watermarked": true
+    }
+  ],
+  "checklist": [
+    {
+      "id": "7415aebe-85e2-4fb8-ad48-cc14f70bbd76",
+      "text": "Equipamento testado e funcionando",
+      "isChecked": true
+    },
+    {
+      "id": "9c82f842-b491-4765-bb61-a93bfc191057",
+      "text": "Cabos organizados e identificados",
+      "isChecked": true
+    },
+    {
+      "id": "446d4584-6210-4bdc-89dc-50c1f3d8f307",
+      "text": "Rede \/ Internet validada",
+      "isChecked": true
+    },
+    {
+      "id": "2dec4a79-f7ea-4203-bb95-3f26c91cff66",
+      "text": "Sistema \/ PDV operacional",
+      "isChecked": true
+    },
+    {
+      "id": "38ba546c-5b99-4225-83ce-68702ead2fd8",
+      "text": "Local limpo e organizado",
+      "isChecked": false
+    },
+    {
+      "id": "5bafd540-7157-4b38-b828-46b4b32f03d4",
+      "text": "Responsável da loja orientado",
+      "isChecked": false
+    }
+  ]
+}
