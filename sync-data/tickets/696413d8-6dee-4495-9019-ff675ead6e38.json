@@ -1,0 +1,70 @@
+{
+  "id": "696413d8-6dee-4495-9019-ff675ead6e38",
+  "ticketNumber": "CH-20261211-1429",
+  "storeName": "Teste",
+  "sectorOrEquipment": "Servidor",
+  "technicianName": "Reinaldo",
+  "status": "OPEN",
+  "problemDescription": "ruim",
+  "solutionDescription": "",
+  "responsibleName": "Bruno",
+  "signatureFileName": "sig_696413d8-6dee-4495-9019-ff675ead6e38_1797010210870.png",
+  "approvalStatus": "PENDING",
+  "approvalNotes": "",
+  "approvedBy": "",
+  "approvedAt": 0,
+  "deviceName": "Xiaomi 2412DPC0AG",
+  "isDeleted": false,
+  "createdAt": 1797010142419,
+  "updatedAt": 1797010210912,
+  "photos": [
+    {
+      "id": "2585dbca-9bec-4302-ba7e-279bc0ed52a9",
+      "ticketId": "696413d8-6dee-4495-9019-ff675ead6e38",
+      "type": "BEFORE",
+      "fileName": "before_1797010173195.jpg",
+      "timestamp": 1797010173340,
+      "watermarked": true
+    },
+    {
+      "id": "7ae9d645-08b7-44c3-8dad-02ecc954cea0",
+      "ticketId": "696413d8-6dee-4495-9019-ff675ead6e38",
+      "type": "AFTER",
+      "fileName": "after_1797010178393.jpg",
+      "timestamp": 1797010178515,
+      "watermarked": true
+    }
+  ],
+  "checklist": [
+    {
+      "id": "505b574f-62fe-4782-9e53-c13967ea8e22",
+      "text": "Equipamento testado e funcionando",
+      "isChecked": false
+    },
+    {
+      "id": "c5e5c817-ec63-4363-bdb9-10467151efba",
+      "text": "Cabos organizados e identificados",
+      "isChecked": false
+    },
+    {
+      "id": "77500f48-105f-4cf0-84c2-fb1d7170ca68",
+      "text": "Rede \/ Internet validada",
+      "isChecked": true
+    },
+    {
+      "id": "e921992d-0c66-434b-8a31-a6efc2badb4c",
+      "text": "Sistema \/ PDV operacional",
+      "isChecked": true
+    },
+    {
+      "id": "5ee23ff6-aa65-4645-a272-2c6457c64a4b",
+      "text": "Local limpo e organizado",
+      "isChecked": true
+    },
+    {
+      "id": "c15d94f3-b273-49c3-b977-0fe039c7122c",
+      "text": "Responsável da loja orientado",
+      "isChecked": false
+    }
+  ]
+}
