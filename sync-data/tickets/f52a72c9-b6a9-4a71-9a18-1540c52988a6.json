@@ -14,12 +14,12 @@
   "approvedBy": "",
   "approvedAt": 0,
   "deviceName": "Xiaomi 2412DPC0AG",
-  "scope": "GENERAL",
+  "scope": "URGENT",
   "targetDeviceId": "",
   "targetDeviceName": "",
   "isDeleted": false,
   "createdAt": 1797012581180,
-  "updatedAt": 1797012685258,
+  "updatedAt": 1797019991096,
   "photos": [
     {
       "id": "9d4f530d-b5c9-45e3-b73e-a2a2d60a9f69",
@@ -51,12 +51,12 @@
     },
     {
       "id": "446d4584-6210-4bdc-89dc-50c1f3d8f307",
-      "text": "Rede \/ Internet validada",
+      "text": "Rede / Internet validada",
       "isChecked": true
     },
     {
       "id": "2dec4a79-f7ea-4203-bb95-3f26c91cff66",
-      "text": "Sistema \/ PDV operacional",
+      "text": "Sistema / PDV operacional",
       "isChecked": true
     },
     {
