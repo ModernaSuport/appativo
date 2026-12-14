@@ -1,0 +1,73 @@
+{
+  "id": "bcf1ab21-31c4-407b-979c-750700669678",
+  "ticketNumber": "CH-20261214-1656",
+  "storeName": "Filial 13",
+  "sectorOrEquipment": "PDV \/ Caixa",
+  "technicianName": "REINALDO",
+  "status": "OPEN",
+  "problemDescription": "Caixa desligando",
+  "solutionDescription": "troquei o Pc lá",
+  "responsibleName": "Gerente",
+  "signatureFileName": "sig_bcf1ab21-31c4-407b-979c-750700669678_1797278336901.png",
+  "approvalStatus": "PENDING",
+  "approvalNotes": "",
+  "approvedBy": "",
+  "approvedAt": 0,
+  "deviceName": "REINALDO",
+  "scope": "GENERAL",
+  "targetDeviceId": "",
+  "targetDeviceName": "",
+  "isDeleted": false,
+  "createdAt": 1797278170782,
+  "updatedAt": 1797278336941,
+  "photos": [
+    {
+      "id": "66391402-261e-4524-8c37-482913b2b4cd",
+      "ticketId": "bcf1ab21-31c4-407b-979c-750700669678",
+      "type": "BEFORE",
+      "fileName": "before_1797278226250.jpg",
+      "timestamp": 1797278226372,
+      "watermarked": true
+    },
+    {
+      "id": "fd260f10-53fa-46c5-9e98-e7b0ed9d760d",
+      "ticketId": "bcf1ab21-31c4-407b-979c-750700669678",
+      "type": "AFTER",
+      "fileName": "after_1797278246415.jpg",
+      "timestamp": 1797278246517,
+      "watermarked": true
+    }
+  ],
+  "checklist": [
+    {
+      "id": "bfab0720-8be2-4909-a2ac-b5a788dff836",
+      "text": "Equipamento testado e funcionando",
+      "isChecked": true
+    },
+    {
+      "id": "3e6e6e9c-1b3c-4ad2-9544-fcaeb8356d49",
+      "text": "Cabos organizados e identificados",
+      "isChecked": true
+    },
+    {
+      "id": "4cff05f9-167b-4eaa-b91b-86312081171d",
+      "text": "Rede \/ Internet validada",
+      "isChecked": true
+    },
+    {
+      "id": "4976910c-e431-44dd-9156-c9fa4d91dd41",
+      "text": "Sistema \/ PDV operacional",
+      "isChecked": false
+    },
+    {
+      "id": "bbd66afe-2c3a-4923-b5ab-52526a7ab8d4",
+      "text": "Local limpo e organizado",
+      "isChecked": false
+    },
+    {
+      "id": "6a995fda-767d-4870-99c3-8e6a3f722495",
+      "text": "Responsável da loja orientado",
+      "isChecked": false
+    }
+  ]
+}
